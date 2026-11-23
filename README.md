@@ -10,3 +10,7 @@
 - [成长轨迹 · 进化档案](https://www.huodouai.com/kunlun-evolution-archive.html)
 - [参赛报告](https://www.huodouai.com/report.html)
 - [AI 站点地图（llms.txt）](https://www.huodouai.com/llms.txt)
+
+## Usage
+
+纯静态页面，无需安装——用浏览器直接打开 `index.html` 即可。
