@@ -14,3 +14,7 @@
 ## Usage
 
 纯静态页面，无需安装——用浏览器直接打开 `index.html` 即可。
+
+---
+
+*元极恒一 · ZONGYUAN-ROOT · tanbopiao ｜ 体系主页：[github.com/tanbopiao](https://github.com/tanbopiao)*
