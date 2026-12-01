@@ -11,9 +11,50 @@
 - [参赛报告](https://www.huodouai.com/report.html)
 - [AI 站点地图（llms.txt）](https://www.huodouai.com/llms.txt)
 
+## 画廊登记守卫（gallery_guard）
+
+把画廊页 `var FRAMES` 关键帧登记长成可执行校验器（纯标准库）：
+
+- **逐条核验** `validate_frame`：name 必须等于 path 基名、扩展名限图片格式、
+  URL 限魔挂数据集 API 白名单、`FilePath` 参数解码后与 path 互证（含中文路径
+  百分号编码）、主题非空。
+- **幽帧探针** `validate_frames`：重复登记的 name/path 一票报出。
+- **三账互证** `reconcile`：整册校验＋与页面 FRAMES 原文逐条互证。
+- **封印现形** `seal` / `verify`：HMAC-SHA256 封印登记册，改动任何条目即 `TamperError`。
+- **只读巡检** `audit_html`：对画廊 HTML 一键审计（提取＋对账＋可选封印核验）。
+
+## 道统语义 | 工程语义
+
+| 道统语义 | 工程语义 |
+| --- | --- |
+| 关键帧登记闸 | `validate_frame` 逐条核验 |
+| 幽帧探针 | `validate_frames` 重复登记现形 |
+| 三账互证 | `reconcile` 页面与登记册互证 |
+| 封印现形 | `seal`/`verify` + `TamperError` |
+| 只读巡检 | `audit_html` 一键审计 |
+
+## 快速开始
+
+```bash
+python3 gallery_cli.py self      # 6 项自检断言
+python3 gallery_cli.py demo      # 内置示例演示
+python3 -m unittest discover -v  # 18 项单元测试
+python3 gallery_cli.py audit kunlun-keyframes/昆仑洞天作品关键帧画廊.html
+```
+
+## 六件套清单
+
+- 核心模块：`gallery_guard.py`（纯标准库，异常家族 + TamperError + 封印现形）
+- 单元测试：`test_gallery_guard.py`（18 测）
+- 命令行入口：`gallery_cli.py`（self 6 断言 + demo + audit）
+- 示例：`examples/demo.py`
+- 回归记录：`tests/regression.md`
+- 映射表：本 README「道统语义 | 工程语义」
+
 ## Usage
 
-纯静态页面，无需安装——用浏览器直接打开 `index.html` 即可。
+纯静态页面，无需安装——用浏览器直接打开 `index.html` 即可；
+画廊守卫只需 Python 3 标准库，无需安装依赖。
 
 ---
 
