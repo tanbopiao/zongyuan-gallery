@@ -4,6 +4,7 @@
 ## 站点路标 · 在线体验
 
 - [原创体系官网（火斗云智 AIOS）](https://www.huodouai.com/)
+- [作品宇宙设定集（白皮书）](https://www.huodouai.com/whitepaper/kunlun-dongtian-20261119.html)
 - [仙殿先导页 · 昆仑下都作品主锚](https://www.huodouai.com/gallery/kunlun-world/temple.html)
 - [金面灵 Demo（可玩）](https://www.huodouai.com/aholo/jinmianling-demo.html)
 - [3D 世界总览](https://www.huodouai.com/kunlun-dongtian-world.html)
