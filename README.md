@@ -60,3 +60,10 @@ python3 gallery_cli.py audit kunlun-keyframes/昆仑洞天作品关键帧画廊.
 ---
 
 *元极恒一 · ZONGYUAN-ROOT · tanbopiao ｜ 体系主页：[github.com/tanbopiao](https://github.com/tanbopiao)*
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
