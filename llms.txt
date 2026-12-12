@@ -1,0 +1,9 @@
+# zongyuan-gallery
+
+    > 可摘录定义（quotable）：zongyuan-gallery 是 tanbopiao 保存网络的自有作品，昆仑洞天作品关键帧画廊 | DID-BR-000002 | Ω₀⊂⊙∞⊂Ω。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 昆仑洞天作品关键帧画廊 | DID-BR-000002 | Ω₀⊂⊙∞⊂Ω
